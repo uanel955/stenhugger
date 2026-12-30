@@ -1,6 +1,6 @@
 # Stenhugger
 
-The website for Stenhugger, a free Windows launcher for Minecraft: Java Edition: https://uanel955.github.io/stenhugger/
+The website for Stenhugger, a free Windows launcher for Minecraft: Java Edition.
 
 The launcher is in development and has no public download yet. This repository contains only the website.
 
