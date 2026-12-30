@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stenhugger, a launcher for Minecraft: Java Edition</title>
+  <meta name="description" content="A free Windows launcher that keeps every setup separate. Not an official Minecraft product.">
+  <style>
+    :root {
+      --rock: #20242b; --deep: #181b21; --line: #3d4550; --chalk: #eceae4; --dust: #a3abb5; --copper: #e08a5b; --patina: #63b89f;
+      color-scheme: dark; font: 16px/1.6 "Ubuntu Mono", "Cascadia Mono", Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--rock); color: var(--chalk); }
+    .notice { background: var(--deep); border-bottom: 1px solid var(--line); padding: 10px 24px; text-align: center; font-size: 14px; }
+    .page { max-width: 1000px; margin: 0 auto; padding: 28px 24px 56px; }
+    .running { display: flex; justify-content: space-between; gap: 16px; color: var(--dust); margin: 0; }
+    h1 { font-size: clamp(32px, 7vw, 56px); line-height: 1.1; margin: 44px 0 14px; letter-spacing: -.03em; }
+    h1::after { content: ""; display: inline-block; width: .5em; height: .85em; margin-left: .14em; background: var(--copper); vertical-align: -.06em; }
+    .lead { font-size: 19px; max-width: 58ch; margin: 0 0 34px; }
+    figure { margin: 0 0 44px; }
+    img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+    figcaption { color: var(--dust); font-size: 14px; margin-top: 8px; }
+    section { display: grid; grid-template-columns: 150px minmax(0, 68ch); gap: 0 28px; padding: 20px 0; border-top: 1px solid var(--line); }
+    h2 { font-size: 16px; margin: 0; color: var(--patina); }
+    section > div > * { margin: 0 0 12px; }
+    section > div > :last-child { margin-bottom: 0; }
+    dt { font-weight: 700; }
+    dd { margin: 0 0 12px; padding-left: 4ch; }
+    dd:last-child { margin-bottom: 0; }
+    code { font: inherit; color: var(--copper); }
+    a { color: var(--patina); }
+    @media (max-width: 680px) {
+      section { grid-template-columns: 1fr; gap: 6px; }
+      .running span:nth-child(2) { display: none; }
+      h1 { margin-top: 30px; }
+    }
+  </style>
+</head>
+<body>
+  <p class="notice" style="margin:0">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+  <div class="page">
+    <p class="running"><span>STENHUGGER(1)</span><span>User Manual</span><span>STENHUGGER(1)</span></p>
+    <main>
+      <h1>stenhugger</h1>
+      <p class="lead">A free Windows launcher for Minecraft: Java Edition. It keeps every setup separate, and lets you undo the changes it makes.</p>
+      <figure>
+        <img src="stenhugger.png" width="1104" height="701" alt="The Stenhugger window, showing one instance and a list of suggested performance changes, each with a checkbox and an explanation.">
+        <figcaption>The performance page. Nothing changes until you choose it. The app is in Danish.</figcaption>
+      </figure>
+
+      <section><h2>STATUS</h2><div>
+        <p>In development. There is no public download yet. Sign-in needs approval for the Minecraft services API before it can be switched on.</p>
+      </div></section>
+
+      <section><h2>DESCRIPTION</h2><div><dl style="margin:0">
+        <dt>Separate instances</dt><dd>Each one has its own game version, mods, settings, worlds and memory limit.</dd>
+        <dt>Backups</dt><dd>The launcher takes a backup before it changes mods or the game version. It keeps the 15 most recent ones, plus any you make yourself.</dd>
+        <dt>Performance profiles</dt><dd>It looks at your computer and suggests mods and settings, with a reason for each. Experimental ones are marked and off by default.</dd>
+        <dt>Mod packs</dt><dd>Export an instance as an <code>.mrpack</code> file.</dd>
+      </dl></div></section>
+
+      <section><h2>SIGN-IN</h2><div>
+        <p>You must sign in with a Microsoft account that owns Minecraft: Java Edition before you can play. The launcher has no way to play without an account.</p>
+        <p>You enter your password only on Microsoft's own website. The launcher never sees it. If you are offline, an account that has already been checked can still start the game.</p>
+      </div></section>
+
+      <section><h2>GAME FILES</h2><div>
+        <p>The game is downloaded from Mojang's own servers and checked against the published checksums. Stenhugger does not host, change or redistribute it.</p>
+      </div></section>
+
+      <section><h2>PRIVACY</h2><div>
+        <p>Stenhugger has no server, no analytics and no ads. Your sign-in, instances and backups stay on your computer, and the sign-in is encrypted with Windows data protection.</p>
+        <p>It connects to Microsoft and Mojang for sign-in and game files, to Fabric for the mod loader, and to Modrinth for mods. To recognise your mods, it sends their checksums to Modrinth.</p>
+      </div></section>
+
+      <section><h2>TRADEMARKS</h2><div>
+        <p>Minecraft is a trademark of Microsoft. Stenhugger is an independent, non-commercial project.</p>
+      </div></section>
+    </main>
+  </div>
+</body>
+</html>
