@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<polygon points="84,16 428,16 496,84 496,428 428,496 84,496 16,428 16,84" fill="#3d4550"/>
+<polygon points="92,36 420,36 476,92 476,420 420,476 92,476 36,420 36,92" fill="#20242b"/>
+<polygon points="372.0,178.0 256.0,112.0 256.0,151.1 355.2,207.6" fill="rgb(224,150,110)" stroke="rgb(224,150,110)" stroke-width="1"/>
+<polygon points="256.0,112.0 140.0,178.0 174.0,197.8 256.0,151.1" fill="rgb(246,172,130)" stroke="rgb(246,172,130)" stroke-width="1"/>
+<polygon points="140.0,178.0 140.0,236.0 174.0,207.4 174.0,197.8" fill="rgb(220,145,105)" stroke="rgb(220,145,105)" stroke-width="1"/>
+<polygon points="140.0,236.0 372.0,276.0 406.0,247.4 174.0,207.4" fill="rgb(160,84,49)" stroke="rgb(160,84,49)" stroke-width="1"/>
+<polygon points="372.0,276.0 372.0,334.0 406.0,353.8 406.0,247.4" fill="rgb(220,145,105)" stroke="rgb(220,145,105)" stroke-width="1"/>
+<polygon points="372.0,334.0 256.0,400.0 256.0,439.1 406.0,353.8" fill="rgb(246,172,130)" stroke="rgb(246,172,130)" stroke-width="1"/>
+<polygon points="256.0,400.0 140.0,334.0 123.2,363.6 256.0,439.1" fill="rgb(224,150,110)" stroke="rgb(224,150,110)" stroke-width="1"/>
+<polygon points="372.0,178.0 256.0,112.0 256.0,72.9 388.8,148.4" fill="rgb(172,96,60)" stroke="rgb(172,96,60)" stroke-width="1"/>
+<polygon points="256.0,112.0 140.0,178.0 106.0,158.2 256.0,72.9" fill="rgb(150,74,40)" stroke="rgb(150,74,40)" stroke-width="1"/>
+<polygon points="140.0,178.0 140.0,236.0 106.0,264.6 106.0,158.2" fill="rgb(176,101,65)" stroke="rgb(176,101,65)" stroke-width="1"/>
+<polygon points="140.0,236.0 372.0,276.0 338.0,304.6 106.0,264.6" fill="rgb(236,162,121)" stroke="rgb(236,162,121)" stroke-width="1"/>
+<polygon points="372.0,276.0 372.0,334.0 338.0,314.2 338.0,304.6" fill="rgb(176,101,65)" stroke="rgb(176,101,65)" stroke-width="1"/>
+<polygon points="372.0,334.0 256.0,400.0 256.0,360.9 338.0,314.2" fill="rgb(150,74,40)" stroke="rgb(150,74,40)" stroke-width="1"/>
+<polygon points="256.0,400.0 140.0,334.0 156.8,304.4 256.0,360.9" fill="rgb(172,96,60)" stroke="rgb(172,96,60)" stroke-width="1"/>
+</svg>
